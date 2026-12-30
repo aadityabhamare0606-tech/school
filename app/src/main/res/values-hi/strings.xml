@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">शिखर - छात्रवृत्ति</string>
+    <string name="app_name_short">शिखर</string>
+
+    <!-- Home -->
+    <string name="hello_student">नमस्ते विद्यार्थी!</string>
+    <string name="today_practice">आज का अभ्यास, आज की ताकत.</string>
+    <string name="choose_practise">अभ्यास कैसे चुनें</string>
+    <string name="sample_paper">नमूना पेपर — दिन %1$d</string>
+    <string name="topicwise_practice">विषयवार अभ्यास</string>
+    <string name="previous_year_paper">पिछला वर्ष का पेपर</string>
+    <string name="completed_papers">पूरे किए गए पेपर</string>
+    <string name="report">रिपोर्ट</string>
+    <string name="me">मैं</string>
+
+    <!-- Practice -->
+    <string name="question">प्रश्न</string>
+    <string name="next_question">अगला प्रश्न</string>
+    <string name="finish">समाप्त करें</string>
+    <string name="back">वापस</string>
+    <string name="correct">सही!</string>
+    <string name="wrong">गलत उत्तर.</string>
+    <string name="your_answer">आपका उत्तर: </string>
+    <string name="correct_answer">सही उत्तर: </string>
+    <string name="explanation">व्याख्या: </string>
+    <string name="select_answer">उत्तर चुनें</string>
+    <string name="marks">अंक</string>
+    <string name="score">स्कोर: </string>
+
+    <!-- Report -->
+    <string name="clear_answers">स्पष्ट उत्तर</string>
+    <string name="weak_topics">कमजोर विषय — पिछले 3 पेपर</string>
+    <string name="improvement">सुधार: </string>
+    <string name="improved">सुधार हुआ</string>
+    <string name="needs_work">सुधार चाहिए</string>
+    <string name="same">समान</string>
+    <string name="next_paper">अगला पेपर</string>
+    <string name="practise_topic">विषय अभ्यास करें</string>
+    <string name="past_reports">पिछली रिपोर्ट</string>
+    <string name="no_reports">कोई रिपोर्ट नहीं</string>
+    <string name="complete_paper_hint">रिपोर्ट देखने के लिए पेपर पूरा करें.</string>
+    <string name="paper">पेपर </string>
+    <string name="start">शुरू करें</string>
+
+    <!-- Me -->
+    <string name="me_title">मैं</string>
+    <string name="language">भाषा</string>
+    <string name="premium_unlock">प्रीमियम अनलॉक</string>
+    <string name="all_papers_unlocked">सभी 30 पेपर अनलॉक</string>
+    <string name="paper1_free">पेपर 1 मुफ्त, बाकी सशुल्क</string>
+    <string name="price_year">कीमत: ₹%1$d / वर्ष</string>
+    <string name="pay_upi">UPI से भुगतान करें और अनलॉक करें</string>
+    <string name="subscription_active">धन्यवाद! आपकी सदस्यता सक्रिय है.</string>
+    <string name="for_parents">माता-पिता / शिक्षकों के लिए</string>
+    <string name="upi_id">UPI आईडी (भुगतान प्राप्त करने के लिए)</string>
+    <string name="whatsapp_no">व्हाट्सएप नंबर (91 सहित)</string>
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="your_progress">आपकी प्रगति</string>
+    <string name="papers">पेपर</string>
+    <string name="avg_score">औसत स्कोर</string>
+    <string name="best_score">सर्वश्रेष्ठ स्कोर</string>
+    <string name="works_offline">ऑफ़लाइन काम करता है</string>
+
+    <!-- Payment dialog -->
+    <string name="pay_via_upi">UPI के माध्यम से भुगतान करें</string>
+    <string name="amount">राशि: ₹%1$d</string>
+    <string name="your_upi_id">आपका UPI आईडी:</string>
+    <string name="payment_done">भुगतान हो गया</string>
+    <string name="payment_unlock">भुगतान प्राप्त होने पर तुरंत अनलॉक हो जाएगा.</string>
+
+    <!-- Themes -->
+    <string name="th_light">लाइट</string>
+    <string name="th_dark">डार्क</string>
+
+    <!-- Bottom bar -->
+    <string name="tab_home">होम</string>
+    <string name="tab_practice">अभ्यास</string>
+    <string name="tab_report">रिपोर्ट</string>
+    <string name="tab_me">मैं</string>
+
+    <!-- Practice list -->
+    <string name="all_30_papers">सभी 30 पेपर</string>
+    <string name="paper_day">पेपर %1$d</string>
+    <string name="questions_marks">%1$d प्रश्न · %2$d अंक</string>
+
+    <!-- App info -->
+    <string name="shikhar_version">शिखर 1.0</string>
+
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Shikhar" parent="android:Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">शिखर - Scholarship</string>
+    <string name="app_name_short">शिखर</string>
+
+    <!-- Home -->
+    <string name="hello_student">Hello Student!</string>
+    <string name="today_practice">Today\'s practice, today\'s strength.</string>
+    <string name="choose_practise">Choose how to practise</string>
+    <string name="sample_paper">Sample Paper — Day %1$d</string>
+    <string name="topicwise_practice">Topicwise Practice</string>
+    <string name="previous_year_paper">Previous Year Paper</string>
+    <string name="completed_papers">Completed Papers</string>
+    <string name="report">Report</string>
+    <string name="me">Me</string>
+
+    <!-- Practice -->
+    <string name="question">Question</string>
+    <string name="next_question">Next Question</string>
+    <string name="finish">Finish</string>
+    <string name="back">Back</string>
+    <string name="correct">Correct!</string>
+    <string name="wrong">Wrong answer.</string>
+    <string name="your_answer">Your answer: </string>
+    <string name="correct_answer">Correct answer: </string>
+    <string name="explanation">Explanation: </string>
+    <string name="select_answer">Select an answer</string>
+    <string name="marks">marks</string>
+    <string name="score">Score: </string>
+
+    <!-- Report -->
+    <string name="clear_answers">Clear Answers</string>
+    <string name="weak_topics">Weak Topics — Last 3 Papers</string>
+    <string name="improvement">Improvement: </string>
+    <string name="improved">Improved</string>
+    <string name="needs_work">Needs Work</string>
+    <string name="same">Same</string>
+    <string name="next_paper">Next Paper</string>
+    <string name="practise_topic">Practise Topic</string>
+    <string name="past_reports">Past Reports</string>
+    <string name="no_reports">No reports yet</string>
+    <string name="complete_paper_hint">Complete a paper to see reports here.</string>
+    <string name="paper">Paper </string>
+    <string name="start">Start</string>
+
+    <!-- Me -->
+    <string name="me_title">Me</string>
+    <string name="language">Language</string>
+    <string name="premium_unlock">Premium Unlock</string>
+    <string name="all_papers_unlocked">All 30 papers unlocked</string>
+    <string name="paper1_free">Paper 1 free · Rest paid</string>
+    <string name="price_year">Price: ₹%1$d / year</string>
+    <string name="pay_upi">Pay via UPI &amp; Unlock</string>
+    <string name="subscription_active">Thank you! Your subscription is active.</string>
+    <string name="for_parents">For Parents / Teachers</string>
+    <string name="upi_id">UPI ID (for receiving payments)</string>
+    <string name="whatsapp_no">WhatsApp Number (with 91)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="your_progress">Your Progress</string>
+    <string name="papers">Papers</string>
+    <string name="avg_score">Avg Score</string>
+    <string name="best_score">Best Score</string>
+    <string name="works_offline">Works offline</string>
+
+    <!-- Payment dialog -->
+    <string name="pay_via_upi">Pay via UPI</string>
+    <string name="amount">Amount: ₹%1$d</string>
+    <string name="your_upi_id">Your UPI ID:</string>
+    <string name="payment_done">Payment Done</string>
+    <string name="payment_unlock">Unlocks instantly after payment is received.</string>
+
+    <!-- Themes -->
+    <string name="th_light">Light</string>
+    <string name="th_dark">Dark</string>
+
+    <!-- Bottom bar -->
+    <string name="tab_home">Home</string>
+    <string name="tab_practice">Practice</string>
+    <string name="tab_report">Report</string>
+    <string name="tab_me">Me</string>
+
+    <!-- Practice list -->
+    <string name="all_30_papers">All 30 Papers</string>
+    <string name="paper_day">Paper %1$d</string>
+    <string name="questions_marks">%1$d questions · %2$d marks</string>
+
+    <!-- App info -->
+    <string name="shikhar_version">Shikhar 1.0</string>
+
+</resources>

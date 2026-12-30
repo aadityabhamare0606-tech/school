@@ -1,0 +1,3 @@
+<resource xmlns:android="http://schemas.android.com/apk/res/android">
+    <bitmap android:src="@drawable/ic_launcher" android:mipmap="true"/>
+</resource>
